@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mothertouchcleaningservices.co.za/sitemap.xml
