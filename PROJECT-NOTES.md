@@ -108,3 +108,12 @@ Four selected photos received AI-assisted exposure, colour and clarity edits usi
 - Skipped the heavily blurred office frame, duplicate portrait, kitchen image with personal household supplies, and window photos showing a person standing on a sill.
 
 Original uploads remain unchanged in Downloads and extracted source copies are in the Codex task work/client-photos-2026-11-24 directory. Old website assets remain tracked for reversal. Pre-photo baseline commit: 671f4fb. To undo just this update later, revert the photography commit rather than resetting unrelated subsequent work.
+
+## Search Console, 15 December 2026
+- Verified HTTPS URL-prefix property in the existing Google account with Google's HTML verification file. Keep google3e0ebafc8e7bd4e3.html deployed.
+- Added sitemap.xml listing the four canonical pages, and robots.txt pointing to the sitemap. Commit 63742b9 pushed to master and confirmed live.
+- All four canonical pages and the sitemap, robots file and ownership file return HTTP 200.
+- Google accepted sitemap.xml and reports Success.
+- Homepage inspection: URL is on Google, Page is indexed.
+- Services page initial inspection: URL unknown to Google. Individual indexing request accepted, confirmed by the Indexing requested dialog. Await Google crawling and indexing.
+- About and Policies inspections: URL is on Google, Page is indexed for both.
